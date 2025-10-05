@@ -1,0 +1,4 @@
+# About Darshatha Wijayasinghe
+Strategic Manager, Head of Software Development and hands-on Software Solutions Architect with over 24 years of experience leading engineering teams and architectural design. Proficient in Digital Architecture and agile project management, consistently driving project success through effective team leadership and technical innovation. Achievements include managing large-scale enterprise projects and optimizing software performance. Committed to leveraging expertise to enhance operational efficiencies and build high-performing teams, ready to make a significant impact in the software development landscape.
+
+[**Profile:** (https://www.linkedin.com/in/darshatha/ "LinkedIn")]
